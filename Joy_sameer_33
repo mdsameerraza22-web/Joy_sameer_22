@@ -1,0 +1,13 @@
+joy_sameer_22/
+│
+├─ app/
+│   ├─ __init__.py          # creates the Flask app (controller)
+│   ├─ models.py            # data layer (optional for this demo)
+│   ├─ routes.py            # controller logic
+│   ├─ static/
+│   │   └─ img/
+│   │       ├─ pic1.jpg
+│   │       └─ pic2.jpg
+│   └─ templates/
+│       └─ index.html       # view
+└─ run.py                   # entry point
